@@ -1,0 +1,16 @@
+{
+  "name": "ikorka-coo-backend",
+  "version": "1.0.0",
+  "description": "Standalone task/report API for the COO panel (ikorka-coo) — separate service and database, not shared with task-dashboard-backend.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "pg": "^8.12.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5"
+  }
+}
